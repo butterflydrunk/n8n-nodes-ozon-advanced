@@ -1,0 +1,30 @@
+{
+  "name": "n8n-nodes-ozon-advanced",
+  "version": "0.1.0",
+  "description": "n8n community nodes for advanced Ozon seller integrations: reviews, auto-replies, product info, analytics.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "ozon",
+    "marketplace",
+    "reviews",
+    "seller"
+  ],
+  "main": "dist/nodes/OzonAdvanced/OzonAdvanced.node.js",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint src/**/*.ts",
+    "dev": "npm run build && n8n"
+  },
+  "dependencies": {
+    "n8n-workflow": "^1.0.0",
+    "n8n-core": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^4.9.5",
+    "eslint": "^8.0.0",
+    "@typescript-eslint/parser": "^5.0.0",
+    "@typescript-eslint/eslint-plugin": "^5.0.0"
+  }
+}
